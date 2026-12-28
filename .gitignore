@@ -1,0 +1,10 @@
+/target/
+/build/
+*.tsv
+*.tmp
+*.class
+.idea/
+*.iml
+.classpath
+.project
+.settings/
